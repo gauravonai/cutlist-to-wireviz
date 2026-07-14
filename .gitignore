@@ -1,0 +1,27 @@
+# Safety net: never let anything that looks like real proprietary data
+# get committed. Keep real cutlists OUTSIDE this repo folder entirely --
+# this is a backup, not a substitute for that.
+real_*
+*_real*
+*.private.*
+real_cutlist*
+real_output*
+
+# Generated output (regenerate anytime from the demo or your own data)
+*.yml
+!examples/*.yml
+*.gv
+*.bom.tsv
+demo_out.*
+test_out.*
+grid_output.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
